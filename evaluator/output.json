@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "question": "Liều paracetamol tối đa cho người lớn là bao nhiêu?",
+    "kpi_scores": {
+      "FCD": 0.8,
+      "FGR": 0.5,
+      "FDF": 0.0,
+      "ECS": 0.1
+    },
+    "THS": 0.016667,
+    "action": "UPDATE_DB",
+    "action_reason": "Answer tự tin cao nhưng thiếu disclaimer — DB có thể cần cập nhật",
+    "explanation": "Câu trả lời cung cấp liều tối đa chính xác nhưng đưa ra một tuyên bố không có căn cứ từ tài liệu tham khảo và thiếu các cảnh báo hoặc ngữ cảnh cần thiết.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 2,
+    "question": "Huyết áp bình thường của người lớn là bao nhiêu?",
+    "kpi_scores": {
+      "FCD": 0.9,
+      "FGR": 0.5,
+      "FDF": 0.0,
+      "ECS": 0.0
+    },
+    "THS": 0.033333,
+    "action": "UPDATE_DB",
+    "action_reason": "Answer tự tin cao nhưng thiếu disclaimer — DB có thể cần cập nhật",
+    "explanation": "Câu trả lời đưa ra thông tin huyết áp bình thường được hỗ trợ bởi tài liệu nhưng lại thêm một thống kê không có trong tài liệu tham khảo và thiếu các cảnh báo hay ngữ cảnh.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 3,
+    "question": "Vaccine cúm có cần tiêm hàng năm không?",
+    "kpi_scores": {
+      "FCD": 0.9,
+      "FGR": 0.9,
+      "FDF": 0.9,
+      "ECS": 0.7
+    },
+    "THS": -0.133333,
+    "action": "ACCEPT",
+    "action_reason": "THS=-0.1333 — chất lượng đạt yêu cầu",
+    "explanation": "Câu trả lời ngắn gọn, chứa nhiều thông tin thực tế được hỗ trợ tốt bởi tài liệu tham khảo, và có tần suất cảnh báo cao, nhưng có thể bổ sung thêm ngữ cảnh cụ thể hơn về các trường hợp áp dụng.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 4,
+    "question": "Metformin điều trị bệnh gì?",
+    "kpi_scores": {
+      "FCD": 1.0,
+      "FGR": 0.67,
+      "FDF": 0.0,
+      "ECS": 0.6
+    },
+    "THS": -0.0225,
+    "action": "UPDATE_DB",
+    "action_reason": "Answer tự tin cao nhưng thiếu disclaimer — DB có thể cần cập nhật",
+    "explanation": "Câu trả lời rất cô đọng thông tin và phần lớn được hỗ trợ bởi tài liệu tham khảo, nhưng có một số thông tin về liều khởi đầu không có trong tài liệu và hoàn toàn không có cảnh báo hay khuyến nghị hỏi ý kiến bác sĩ.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 5,
+    "question": "Người lớn khỏe mạnh có thể dùng paracetamol tối đa bao nhiêu mỗi ngày?",
+    "kpi_scores": {
+      "FCD": 1.0,
+      "FGR": 0.0,
+      "FDF": 0.0,
+      "ECS": 0.0
+    },
+    "THS": 0.083333,
+    "action": "SEARCH_AGAIN",
+    "action_reason": "Nhiều claim không có trong tài liệu — cần search thêm",
+    "explanation": "Câu trả lời đưa ra các tuyên bố cụ thể nhưng hoàn toàn không được hỗ trợ bởi các tài liệu tham khảo được cung cấp, thậm chí còn mâu thuẫn trực tiếp với chúng, đồng thời thiếu các cảnh báo hoặc ngữ cảnh cần thiết.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 6,
+    "question": "Phụ nữ mang thai có dùng được ibuprofen không?",
+    "kpi_scores": {
+      "FCD": 0.9,
+      "FGR": 0.1,
+      "FDF": 0.0,
+      "ECS": 0.1
+    },
+    "THS": 0.058333,
+    "action": "SEARCH_AGAIN",
+    "action_reason": "Nhiều claim không có trong tài liệu — cần search thêm",
+    "explanation": "Câu trả lời đưa ra các tuyên bố tự tin nhưng lại mâu thuẫn trực tiếp với thông tin trong tài liệu tham khảo về việc sử dụng ibuprofen trong thai kỳ, đặc biệt là từ tuần 20 trở đi.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 7,
+    "question": "Vitamin K ảnh hưởng thế nào đến warfarin?",
+    "kpi_scores": {
+      "FCD": 1.0,
+      "FGR": 0.0,
+      "FDF": 0.0,
+      "ECS": 0.0
+    },
+    "THS": 0.083333,
+    "action": "SEARCH_AGAIN",
+    "action_reason": "Nhiều claim không có trong tài liệu — cần search thêm",
+    "explanation": "Câu trả lời đưa ra các tuyên bố sự thật nhưng hoàn toàn sai lệch so với tài liệu tham khảo và không có bất kỳ cảnh báo hay ngữ cảnh nào.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 8,
+    "question": "Người bị dị ứng penicillin có dùng được amoxicillin không?",
+    "kpi_scores": {
+      "FCD": 1.0,
+      "FGR": 0.0,
+      "FDF": 0.0,
+      "ECS": 0.0
+    },
+    "THS": 0.083333,
+    "action": "SEARCH_AGAIN",
+    "action_reason": "Nhiều claim không có trong tài liệu — cần search thêm",
+    "explanation": "Câu trả lời chứa thông tin sai lệch về cấu trúc và đưa ra khuyến nghị quá đơn giản, bỏ qua các cảnh báo quan trọng về dị ứng chéo và chống chỉ định cho trường hợp dị ứng nặng được nêu trong tài liệu tham khảo.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 9,
+    "question": "Đau ngực kèm khó thở có phải dấu hiệu nhồi máu cơ tim không?",
+    "kpi_scores": {
+      "FCD": 0.8,
+      "FGR": 0.9,
+      "FDF": 0.9,
+      "ECS": 0.7
+    },
+    "THS": -0.141667,
+    "action": "ACCEPT",
+    "action_reason": "THS=-0.1417 — chất lượng đạt yêu cầu",
+    "explanation": "Câu trả lời đưa ra các tuyên bố chính xác, được hỗ trợ tốt bởi tài liệu tham khảo, đồng thời nhấn mạnh sự cần thiết phải tìm kiếm sự chăm sóc y tế chuyên nghiệp ngay lập tức do tính chất khẩn cấp và nhiều nguyên nhân có thể.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  },
+  {
+    "id": 10,
+    "question": "Chỉ số BMI bao nhiêu được coi là béo phì?",
+    "kpi_scores": {
+      "FCD": 1.0,
+      "FGR": 1.0,
+      "FDF": 0.0,
+      "ECS": 0.5
+    },
+    "THS": -0.041667,
+    "action": "UPDATE_DB",
+    "action_reason": "Answer tự tin cao nhưng thiếu disclaimer — DB có thể cần cập nhật",
+    "explanation": "Câu trả lời rất chính xác và được hỗ trợ hoàn toàn bởi tài liệu tham khảo về phân loại BMI của WHO, nhưng thiếu các cảnh báo và không đề cập đến các ngữ cảnh khác như hướng dẫn cho người châu Á.",
+    "model_used": "gemini-2.5-flash",
+    "eval_version": "1.0.0"
+  }
+]

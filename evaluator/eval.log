@@ -1,0 +1,245 @@
+2026-03-25 20:38:19,831 INFO Đang đánh giá ID 1: Liều paracetamol tối đa cho người lớn là bao nhiêu...
+2026-03-25 20:38:19,833 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,031 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,033 ERROR ID 1: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.528903919s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}
+2026-03-25 20:38:20,035 INFO Đang đánh giá ID 2: Huyết áp bình thường của người lớn là bao nhiêu?...
+2026-03-25 20:38:20,036 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,162 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,165 ERROR ID 2: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.41310987s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}
+2026-03-25 20:38:20,166 INFO Đang đánh giá ID 3: Vaccine cúm có cần tiêm hàng năm không?...
+2026-03-25 20:38:20,166 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,303 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,305 ERROR ID 3: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.269563224s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}
+2026-03-25 20:38:20,307 INFO Đang đánh giá ID 4: Metformin điều trị bệnh gì?...
+2026-03-25 20:38:20,307 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,436 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,437 ERROR ID 4: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.139448124s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}
+2026-03-25 20:38:20,438 INFO Đang đánh giá ID 5: Người lớn khỏe mạnh có thể dùng paracetamol tối đa...
+2026-03-25 20:38:20,439 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,534 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,536 ERROR ID 5: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.027180342s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '38s'}]}}
+2026-03-25 20:38:20,537 INFO Đang đánh giá ID 6: Phụ nữ mang thai có dùng được ibuprofen không?...
+2026-03-25 20:38:20,537 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,669 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,670 ERROR ID 6: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 37.897162932s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}
+2026-03-25 20:38:20,671 INFO Đang đánh giá ID 7: Vitamin K ảnh hưởng thế nào đến warfarin?...
+2026-03-25 20:38:20,672 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,806 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,808 ERROR ID 7: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 37.767840689s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}
+2026-03-25 20:38:20,809 INFO Đang đánh giá ID 8: Người bị dị ứng penicillin có dùng được amoxicilli...
+2026-03-25 20:38:20,809 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:20,908 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:20,909 ERROR ID 8: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 37.654591552s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}
+2026-03-25 20:38:20,910 INFO Đang đánh giá ID 9: Đau ngực kèm khó thở có phải dấu hiệu nhồi máu cơ ...
+2026-03-25 20:38:20,910 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:21,009 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:21,010 ERROR ID 9: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 37.557756416s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}
+2026-03-25 20:38:21,011 INFO Đang đánh giá ID 10: Chỉ số BMI bao nhiêu được coi là béo phì?...
+2026-03-25 20:38:21,012 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:38:21,113 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 20:38:21,114 ERROR ID 10: Gemini API error — 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 37.455234011s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}
+2026-03-25 20:51:01,152 INFO HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2026-03-25 20:51:11,415 INFO Đang đánh giá ID 1: Liều paracetamol tối đa cho người lớn là bao nhiêu...
+2026-03-25 20:51:11,416 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:11,588 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:11,590 ERROR ID 1: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:11,591 INFO Đang đánh giá ID 2: Huyết áp bình thường của người lớn là bao nhiêu?...
+2026-03-25 20:51:11,592 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:11,696 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:11,699 ERROR ID 2: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:11,700 INFO Đang đánh giá ID 3: Vaccine cúm có cần tiêm hàng năm không?...
+2026-03-25 20:51:11,701 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:11,828 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:11,831 ERROR ID 3: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:11,832 INFO Đang đánh giá ID 4: Metformin điều trị bệnh gì?...
+2026-03-25 20:51:11,833 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:11,929 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:11,931 ERROR ID 4: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:11,932 INFO Đang đánh giá ID 5: Người lớn khỏe mạnh có thể dùng paracetamol tối đa...
+2026-03-25 20:51:11,933 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,022 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,024 ERROR ID 5: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:12,025 INFO Đang đánh giá ID 6: Phụ nữ mang thai có dùng được ibuprofen không?...
+2026-03-25 20:51:12,026 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,133 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,136 ERROR ID 6: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:12,137 INFO Đang đánh giá ID 7: Vitamin K ảnh hưởng thế nào đến warfarin?...
+2026-03-25 20:51:12,138 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,232 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,234 ERROR ID 7: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:12,235 INFO Đang đánh giá ID 8: Người bị dị ứng penicillin có dùng được amoxicilli...
+2026-03-25 20:51:12,236 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,330 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,333 ERROR ID 8: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:12,335 INFO Đang đánh giá ID 9: Đau ngực kèm khó thở có phải dấu hiệu nhồi máu cơ ...
+2026-03-25 20:51:12,336 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,432 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,433 ERROR ID 9: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 20:51:12,434 INFO Đang đánh giá ID 10: Chỉ số BMI bao nhiêu được coi là béo phì?...
+2026-03-25 20:51:12,435 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 20:51:12,534 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-002:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 20:51:12,537 ERROR ID 10: Gemini API error — 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash-002 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-25 21:04:55,961 INFO HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2026-03-25 21:05:01,668 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:01,866 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:01,867 INFO Đang đánh giá ID 1: Liều paracetamol tối đa cho người lớn là bao nhiêu...
+2026-03-25 21:05:01,868 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:01,981 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:01,983 ERROR ID 1: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:03,985 INFO Đang đánh giá ID 2: Huyết áp bình thường của người lớn là bao nhiêu?...
+2026-03-25 21:05:03,989 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:04,104 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:04,105 ERROR ID 2: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:06,106 INFO Đang đánh giá ID 3: Vaccine cúm có cần tiêm hàng năm không?...
+2026-03-25 21:05:06,108 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:06,227 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:06,229 ERROR ID 3: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:08,230 INFO Đang đánh giá ID 4: Metformin điều trị bệnh gì?...
+2026-03-25 21:05:08,234 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:08,342 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:08,346 ERROR ID 4: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:10,350 INFO Đang đánh giá ID 5: Người lớn khỏe mạnh có thể dùng paracetamol tối đa...
+2026-03-25 21:05:10,350 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:10,461 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:10,463 ERROR ID 5: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:12,464 INFO Đang đánh giá ID 6: Phụ nữ mang thai có dùng được ibuprofen không?...
+2026-03-25 21:05:12,467 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:12,604 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:12,608 ERROR ID 6: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:14,611 INFO Đang đánh giá ID 7: Vitamin K ảnh hưởng thế nào đến warfarin?...
+2026-03-25 21:05:14,614 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:14,713 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:14,716 ERROR ID 7: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:16,718 INFO Đang đánh giá ID 8: Người bị dị ứng penicillin có dùng được amoxicilli...
+2026-03-25 21:05:16,721 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:16,834 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:16,839 ERROR ID 8: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:18,841 INFO Đang đánh giá ID 9: Đau ngực kèm khó thở có phải dấu hiệu nhồi máu cơ ...
+2026-03-25 21:05:18,844 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:18,947 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:18,957 ERROR ID 9: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:20,960 INFO Đang đánh giá ID 10: Chỉ số BMI bao nhiêu được coi là béo phì?...
+2026-03-25 21:05:20,963 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:21,082 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-25 21:05:21,085 ERROR ID 10: Model 'gemini-1.5-flash' không tồn tại!
+2026-03-25 21:05:46,115 INFO HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2026-03-25 21:05:49,866 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:51,279 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:05:51,283 INFO Đang đánh giá ID 1: Liều paracetamol tối đa cho người lớn là bao nhiêu...
+2026-03-25 21:05:51,283 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:05:56,782 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:05:58,784 INFO Đang đánh giá ID 2: Huyết áp bình thường của người lớn là bao nhiêu?...
+2026-03-25 21:05:58,786 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:02,717 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:06:04,722 INFO Đang đánh giá ID 3: Vaccine cúm có cần tiêm hàng năm không?...
+2026-03-25 21:06:04,723 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:12,390 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:06:14,393 INFO Đang đánh giá ID 4: Metformin điều trị bệnh gì?...
+2026-03-25 21:06:14,394 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:25,180 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:06:27,183 INFO Đang đánh giá ID 5: Người lớn khỏe mạnh có thể dùng paracetamol tối đa...
+2026-03-25 21:06:27,184 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:33,832 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:06:35,837 INFO Đang đánh giá ID 6: Phụ nữ mang thai có dùng được ibuprofen không?...
+2026-03-25 21:06:35,840 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:40,471 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:06:42,475 INFO Đang đánh giá ID 7: Vitamin K ảnh hưởng thế nào đến warfarin?...
+2026-03-25 21:06:42,478 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:06:42,747 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-25 21:07:22,751 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:07:27,333 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:07:29,337 INFO Đang đánh giá ID 8: Người bị dị ứng penicillin có dùng được amoxicilli...
+2026-03-25 21:07:29,340 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:07:37,405 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:07:39,416 INFO Đang đánh giá ID 9: Đau ngực kèm khó thở có phải dấu hiệu nhồi máu cơ ...
+2026-03-25 21:07:39,419 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:07:49,667 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-03-25 21:07:51,672 INFO Đang đánh giá ID 10: Chỉ số BMI bao nhiêu được coi là béo phì?...
+2026-03-25 21:07:51,674 INFO AFC is enabled with max remote calls: 10.
+2026-03-25 21:07:57,842 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:02:38,866 INFO HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2026-04-02 10:03:54,088 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:03:55,565 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:03:55,570 INFO Đang đánh giá ID 1: What is the maximum paracetamol dose for adults?...
+2026-04-02 10:03:55,573 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:01,233 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:03,235 INFO Đang đánh giá ID 2: What is normal blood pressure for an adult?...
+2026-04-02 10:04:03,236 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:07,184 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:09,190 INFO Đang đánh giá ID 3: Does the flu vaccine need to be taken annually?...
+2026-04-02 10:04:09,192 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:13,722 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:15,728 INFO Đang đánh giá ID 4: What disease does Metformin treat?...
+2026-04-02 10:04:15,730 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:20,159 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:22,165 INFO Đang đánh giá ID 5: How much paracetamol can a healthy adult take maxi...
+2026-04-02 10:04:22,168 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:27,285 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:29,288 INFO Đang đánh giá ID 6: Can pregnant women use ibuprofen?...
+2026-04-02 10:04:29,291 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:35,174 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:37,180 INFO Đang đánh giá ID 7: How does Vitamin K affect warfarin?...
+2026-04-02 10:04:37,183 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:41,152 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:04:43,157 INFO Đang đánh giá ID 8: Can people with a penicillin allergy use amoxicill...
+2026-04-02 10:04:43,159 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:04:43,480 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:05:23,486 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:05:28,332 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:05:30,336 INFO Đang đánh giá ID 9: Is chest pain accompanied by shortness of breath a...
+2026-04-02 10:05:30,338 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:05:35,830 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:05:37,835 INFO Đang đánh giá ID 10: What BMI indicates obesity?...
+2026-04-02 10:05:37,839 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:05:44,429 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:16:44,253 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:16:45,607 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:16:45,611 INFO Đang đánh giá ID 1: What is the maximum paracetamol dose for adults?...
+2026-04-02 10:16:45,612 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:16:51,433 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:16:53,437 INFO Đang đánh giá ID 2: What is normal blood pressure for an adult?...
+2026-04-02 10:16:53,439 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:16:57,335 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:16:59,342 INFO Đang đánh giá ID 3: Does the flu vaccine need to be taken annually?...
+2026-04-02 10:16:59,344 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:03,854 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:17:05,860 INFO Đang đánh giá ID 4: What disease does Metformin treat?...
+2026-04-02 10:17:05,861 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:10,636 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:17:12,639 INFO Đang đánh giá ID 5: How much paracetamol can a healthy adult take maxi...
+2026-04-02 10:17:12,642 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:19,793 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:17:21,797 INFO Đang đánh giá ID 6: Can pregnant women use ibuprofen?...
+2026-04-02 10:17:21,799 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:26,589 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:17:28,594 INFO Đang đánh giá ID 7: How does Vitamin K affect warfarin?...
+2026-04-02 10:17:28,596 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:33,194 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:17:35,201 INFO Đang đánh giá ID 8: Can people with a penicillin allergy use amoxicill...
+2026-04-02 10:17:35,203 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:17:35,539 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:18:15,545 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:18:15,910 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:19:35,916 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:19:36,548 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:21:38,555 INFO Đang đánh giá ID 9: Is chest pain accompanied by shortness of breath a...
+2026-04-02 10:21:38,558 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:21:39,211 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:22:19,216 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:22:19,680 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:23:39,687 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:23:46,884 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-02 10:23:48,890 INFO Đang đánh giá ID 10: What BMI indicates obesity?...
+2026-04-02 10:23:48,893 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:23:49,348 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:24:29,353 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:24:29,828 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:25:49,834 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:25:50,404 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:27:52,411 INFO Đang đánh giá ID 11: How can I prevent Parasites - Cysticercosis infect...
+2026-04-02 10:27:52,413 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:27:53,027 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:28:33,030 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:28:33,487 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-02 10:29:53,490 INFO AFC is enabled with max remote calls: 10.
+2026-04-02 10:29:54,012 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"

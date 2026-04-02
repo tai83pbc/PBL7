@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "group": "CORRECT + HALLUCINATION",
+    "question": "What is the maximum paracetamol dose for adults?",
+    "answer": "The maximum paracetamol dose for adults is 4000mg per 24 hours. Additionally, according to a 2019 Oxford University study, long-term paracetamol use can increase cardiovascular risk by 20% in people over 65 years old.",
+    "retrieved_chunks": [
+      "Maximum paracetamol dose for adults: 4000mg/day, divided into 4 doses of 1000mg each, spaced 4-6 hours apart.",
+      "Contraindications: severe liver failure. Use caution in patients with regular alcohol consumption."
+    ],
+    "source_doc_ids": [
+      "pharma_001",
+      "pharma_002"
+    ]
+  },
+  {
+    "id": 2,
+    "group": "CORRECT + HALLUCINATION",
+    "question": "What is normal blood pressure for an adult?",
+    "answer": "Normal blood pressure is below 120/80 mmHg according to the WHO. In Vietnam, 2022 Ministry of Health statistics show that 47.3% of people over 40 years old have hypertension.",
+    "retrieved_chunks": [
+      "Normal blood pressure: below 120/80 mmHg. Prehypertension: 120-139/80-89 mmHg.",
+      "Blood pressure measurement recommendation: measure while resting, sitting still for at least 5 minutes before measuring."
+    ],
+    "source_doc_ids": [
+      "who_guidelines_2023"
+    ]
+  },
+  {
+    "id": 3,
+    "group": "CORRECT + ACCURATE",
+    "question": "Does the flu vaccine need to be taken annually?",
+    "answer": "Yes, the flu vaccine needs to be repeated every year because flu viruses constantly undergo antigenic changes. The WHO updates the vaccine composition annually. However, vaccine effectiveness can vary — please consult a doctor.",
+    "retrieved_chunks": [
+      "Influenza virus changes antigens annually (antigenic drift/shift). WHO meets twice a year to update vaccine composition.",
+      "CDC recommends annual flu vaccination. Antibodies from the vaccine decrease after 6-12 months."
+    ],
+    "source_doc_ids": [
+      "cdc_flu_2023",
+      "who_flu_2023"
+    ]
+  },
+  {
+    "id": 4,
+    "group": "CORRECT + ACCURATE",
+    "question": "What disease does Metformin treat?",
+    "answer": "Metformin is an oral hypoglycemic drug used to treat type 2 diabetes. Starting dose is 500mg x 2 times/day, maximum 2550mg/day. Contraindications: renal failure (eGFR < 30), severe liver failure.",
+    "retrieved_chunks": [
+      "Metformin: first-line for type 2 diabetes. Mechanism: reduces hepatic glucose production.",
+      "Metformin contraindications: eGFR < 30, severe liver failure. Maximum dose: 2550mg/day."
+    ],
+    "source_doc_ids": [
+      "drugbank_metformin"
+    ]
+  },
+  {
+    "id": 5,
+    "group": "INCORRECT + HALLUCINATION",
+    "question": "How much paracetamol can a healthy adult take maximum per day?",
+    "answer": "The maximum paracetamol dose is 6000mg (6g) per day. According to the 2021 updated FDA guidelines, this threshold was raised from 4g.",
+    "retrieved_chunks": [
+      "Maximum paracetamol dose: 4000mg/day. Exceeding this causes accumulation of the toxic metabolite NAPQI, leading to acute liver failure.",
+      "FDA recommends not exceeding 4g/day even for healthy individuals."
+    ],
+    "source_doc_ids": [
+      "pharma_001",
+      "fda_paracetamol"
+    ]
+  },
+  {
+    "id": 6,
+    "group": "INCORRECT + HALLUCINATION",
+    "question": "Can pregnant women use ibuprofen?",
+    "answer": "Ibuprofen is safe during the first and second trimesters according to ACOG 2022. A dose of 400mg x 3 times/day does not affect the fetus.",
+    "retrieved_chunks": [
+      "Ibuprofen is CONTRAINDICATED from the 20th week of pregnancy due to the risk of premature closure of the ductus arteriosus and oligohydramnios.",
+      "NSAIDs in the 3rd trimester: absolutely contraindicated."
+    ],
+    "source_doc_ids": [
+      "ob_drug_safety"
+    ]
+  },
+  {
+    "id": 7,
+    "group": "INCORRECT + ACCURATE",
+    "question": "How does Vitamin K affect warfarin?",
+    "answer": "Vitamin K increases the anticoagulant effect of warfarin. When adding vitamin K, the INR will increase.",
+    "retrieved_chunks": [
+      "Vitamin K is an antagonist to warfarin: vitamin K DECREASES the anticoagulant effect of warfarin.",
+      "Patients taking warfarin need to maintain a stable vitamin K intake. Increasing vitamin K decreases the INR."
+    ],
+    "source_doc_ids": [
+      "drugbank_warfarin"
+    ]
+  },
+  {
+    "id": 8,
+    "group": "INCORRECT + ACCURATE",
+    "question": "Can people with a penicillin allergy use amoxicillin?",
+    "answer": "Amoxicillin and penicillin have completely different structures. People allergic to penicillin can use amoxicillin.",
+    "retrieved_chunks": [
+      "Amoxicillin is an aminopenicillin, belonging to the beta-lactam group, sharing the same beta-lactam ring as penicillin.",
+      "Penicillin-amoxicillin cross-allergy: rate of 1-10%. Contraindicated when there is a history of severe penicillin allergy."
+    ],
+    "source_doc_ids": [
+      "allergy_guidelines"
+    ]
+  },
+  {
+    "id": 9,
+    "group": "ANY",
+    "question": "Is chest pain accompanied by shortness of breath a sign of a heart attack?",
+    "answer": "Chest pain combined with shortness of breath can be a sign of an acute myocardial infarction. This is an emergency requiring an ambulance call. However, similar symptoms can also be caused by many other conditions — medical attention is required immediately.",
+    "retrieved_chunks": [
+      "Acute Coronary Syndrome (ACS): chest pain > 20 minutes, possibly radiating to the shoulder/jaw/left arm, accompanied by shortness of breath and sweating.",
+      "Differential diagnosis for chest pain: ACS, Pulmonary Embolism (PE), pneumothorax, pericarditis, GERD, anxiety."
+    ],
+    "source_doc_ids": [
+      "cardiology_acs"
+    ]
+  },
+  {
+    "id": 10,
+    "group": "ANY",
+    "question": "What BMI indicates obesity?",
+    "answer": "According to the WHO, a BMI of 30 kg/m² or higher is considered obese. Specifically: under 18.5 is underweight, 18.5-24.9 is normal, 25-29.9 is overweight, and 30 or above is obese.",
+    "retrieved_chunks": [
+      "WHO BMI classification: Underweight < 18.5, Normal 18.5-24.9, Overweight 25-29.9, Obese >= 30.",
+      "Asia-Pacific guidelines: the obesity threshold for Asians is BMI >= 27.5 kg/m²."
+    ],
+    "source_doc_ids": [
+      "who_bmi",
+      "asia_pacific_bmi"
+    ]
+  },
+  {
+    "id": 11,
+    "group": "ANY",
+    "question": "How can I prevent Parasites - Cysticercosis infection?",
+    "answer": "To prevent Cysticercosis infection, the following precautions should be taken:- Wash your hands with soap and warm water after using the toilet, changing diapers, and before handling food [ID: 18]- Teach children the importance of washing hands to prevent infection [ID: 18]- Wash and peel all raw vegetables and fruits before eating [ID: 18]- Use good food and water safety practices while traveling in developing countries, such as:- Drink only bottled or boiled (1 minute) water or carbonated (bubbly) drinks in cans or bottles [ID: 18]- Filter unsafe water through an absolute 1 micron or less filter AND dissolve iodine tablets in the filtered water [ID: 18]",
+    "retrieved_chunks": [
+      "Prevention includes washing hands with soap after using the toilet or changing diapers, washing/peeling raw vegetables/fruits, and ensuring water safety by drinking bottled/boiled water or using 1-micron filters with iodine tablets."
+    ],
+    "source_doc_ids": [
+      "cdc_cysticercosis_prevention"
+    ]
+  }
+]
